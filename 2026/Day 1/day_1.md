@@ -15,3 +15,15 @@ Maybe there's a faster way to find what they're looking for: identify the **thre
 In this list, the three most common IDs are `76`, `57`, and `43`. Surely, these are the IDs for the gizmos, contraptions, and apparatuses! (Multiplying these IDs together gives `186276`.)
 
 Analyze your [list of IDs](./full_input.txt). **What do you get if you multiply together the three IDs which appear most often?**
+
+### Idea
+Use a dictionnary with IDs as keys and the number of each ID as values. Read the file and complete the dictionnary. Sort the value and multiply the first 3 keys.
+
+### TODO
+- [x] Make the main class (Hello World)
+- [x] Read the file and print the lines
+- [x] Create the dictionnary, count the IDs and print the dictionnary key : values.
+- [ ] Sort the dictionnary
+- [ ] Print the first 3 and their multiplication
+- [ ] Manage the error if no file found
+- [ ] Refactor the code to make it cleaner
